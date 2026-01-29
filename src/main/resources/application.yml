@@ -1,0 +1,26 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:admin
+    username: sa
+    password:
+    driverClassName: org.h2.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: validate
+      format_sql: true
+  h2:
+    console:
+      enabled: true
+
+security:
+  jwt:
+    token:
+      secret: dlc~!.G^$|2{X$BHOfn-nIjCz;`4r9eI[Ypul@-cq-8eb@tz~QXB0]I)p{kJgZhs0:5p6+f9y~p*:`KYX!~.op_@TL
+---
+spring:
+  mail:
+    host: host
+    port: 01
+    username: user
+    password: pass
